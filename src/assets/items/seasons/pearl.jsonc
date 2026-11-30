@@ -678,8 +678,12 @@
   {
     "id": 3430,
     "guid": "GHTGxLcYvY",
-    "type": "Special",
+    "type": "Furniture",
     "name": "The Pearl",
-    "icon": "https://sky-planner.com/assets/game/items/GHTGxLcYvY.png"
+    "icon": "https://sky-planner.com/assets/game/items/GHTGxLcYvY.png",
+    "_wiki": {
+      "href": ""
+    },
+    "order": 13400
   }
 ]
