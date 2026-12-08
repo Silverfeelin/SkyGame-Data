@@ -94,5 +94,12 @@
     "name": "Loyalty Store",
     "permanent": "loyalty",
     "itemList": "f61nK9wZY_"
+  },
+  {
+    "guid": "X1upCAA-_u",
+    "type": "Object",
+    "name": "The Pearl",
+    "permanent": "pearl",
+    "iaps": ["hvWnQy4QBt"]
   }
 ]
