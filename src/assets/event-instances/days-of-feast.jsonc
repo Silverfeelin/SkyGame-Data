@@ -99,5 +99,16 @@
     "_calendar": {
       "href": "https://skydreamers.notion.site/Days-of-Feast-2bf8261c87dd8066b4b3e9cc76889137"
     }
+  },
+  {
+    "guid": "aFolJXpYWw",
+    "date": "2026-12-18",
+    "endDate": "2027-01-07",
+    "calculatorData": {
+      "dailyCurrencyAmount": 5
+    },
+    "_calendar": {
+      "href": "https://skydreamers.notion.site/Days-of-Feast-4328261c87dd80f3b818c83b670cb0c9"
+    }
   }
 ]
