@@ -199,6 +199,10 @@ Contributions through pull requests are welcome and very much appreciated.
 
 The main goal of this project is to provide the data in an accessible and serverless format. This allows projects such as the Sky Planner to be hosted with static assets and not rely on a back-end for fetching data.
 
+**Can I use the images linked in the data?**
+
+This project links to a lot images, primarily those hosted on the [Sky: Children of the Light Wiki](https://sky-children-of-the-light.fandom.com/). If you want to use these images (e.g. embedding them on your website), please check the wiki for permission and attribution, or [reach out to the wiki team directly](https://sky-children-of-the-light.fandom.com/wiki/Help:Admins_and_Moderators).
+
 ## License
 
 [MIT License](LICENSE)
