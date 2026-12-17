@@ -271,8 +271,14 @@
   {
     "guid": "f9Pek497fm",
     "type": "Event",
-    "name": "Winter Courier",
+    "name": "Winter Courier", // 2025
     "imageUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/a/a7/Winter-Courier-Guide-2025.png"
+  },
+  {
+    "guid": "8IXQAd-NDt",
+    "type": "Event",
+    "name": "Winter Courier", // 2026
+    "imageUrl": ""
   },
   // Days of Color
   {

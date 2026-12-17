@@ -104,8 +104,19 @@
     "guid": "aFolJXpYWw",
     "date": "2026-12-18",
     "endDate": "2027-01-07",
+    "spirits": ["2fqoUvpj0m", "DJZwrKx1Jk"],
+    "shops": ["ihmNdjrJ0R", "aIucShJcqG", "cq_9hgC49m", "um6iQ4nHXu", "SVTnMW6dX8"],
     "calculatorData": {
-      "dailyCurrencyAmount": 5
+      "dailyCurrencyAmount": 5,
+      "timedCurrency": [
+        {
+          "guid": "O7LZK2Cw4-",
+          "date": "2026-12-18",
+          "endDate": "2027-01-07",
+          "amount": 15,
+          "description": "Bonus event currency"
+        }
+      ]
     },
     "_calendar": {
       "href": "https://skydreamers.notion.site/Days-of-Feast-4328261c87dd80f3b818c83b670cb0c9"

@@ -683,5 +683,175 @@
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2025#Fluffy_Winter_Wear"
     },
     "order": 2400
+  },
+  {
+    "id": 3431,
+    "guid": "ncvEayaZKm",
+    "type": "Cape",
+    "name": "Wondrous Winter Adornment Cape",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/a/a3/Wondrous-Winter-Adornment-Shawl-Cape-icon.png",
+    "previewUrl": "",
+    "_wiki": {
+      "href": ""
+    },
+    "order": 999999
+  },
+  {
+    "id": 3432,
+    "guid": "_blbgrhY8C",
+    "type": "HeadAccessory",
+    "name": "Wondrous Winter Adornment Yeti Earmuffs",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/f/f3/Wondrous-Winter-Adornment-Yeti-Earmuffs-Head-Accessory-icon.png",
+    "previewUrl": "",
+    "_wiki": {
+      "href": ""
+    },
+    "order": 999999
+  },
+  {
+    "id": 3433,
+    "guid": "W8B0TNrxM0",
+    "type": "HairAccessory",
+    "name": "Wondrous Winter Snowflake",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/5/52/Wondrous-Winter-Snowflake-Hair-Accessory-icon.png",
+    "previewUrl": "",
+    "_wiki": {
+      "href": ""
+    },
+    "order": 999999
+  },
+  {
+    "id": 3434,
+    "guid": "wSiIvqMCrT",
+    "type": "Necklace",
+    "name": "Festive Neck Wreath",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/9b/Festive-Neck-Wreath-Necklace-icon.png",
+    "previewUrl": "",
+    "_wiki": {
+      "href": ""
+    },
+    "order": 999999
+  },
+  {
+    "id": 3435,
+    "guid": "Tgl1QP3BwY",
+    "type": "OutfitShoes",
+    "name": "Festive Attire Trousers",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/b/b0/Festive-Attire-Trousers-Outfit-icon.png",
+    "previewUrl": "",
+    "dye": {
+      "primary": {},
+      "previewUrl": ""
+    },
+    "_wiki": {
+      "href": ""
+    },
+    "order": 999999
+  },
+  {
+    "id": 3436,
+    "guid": "Q4CND7s5EE",
+    "type": "Cape",
+    "name": "Festive Attire Cape",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/4/42/Festive-Attire-Cape-icon.png",
+    "previewUrl": "",
+    "dye": {
+      "primary": {},
+      "previewUrl": ""
+    },
+    "_wiki": {
+      "href": ""
+    },
+    "order": 999999
+  },
+  {
+    "id": 3437,
+    "guid": "2PCcbbxHQz",
+    "type": "Furniture",
+    "name": "Ice Console",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/5/5f/Ice-Console-Table-Prop-icon.png",
+    "previewUrl": "",
+    "_wiki": {
+      "href": ""
+    },
+    "order": 999999
+  },
+  {
+    "id": 3438,
+    "guid": "EOa0UwRzm2",
+    "type": "Furniture",
+    "name": "Ice Kitchen Oven",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/7/7f/Ice-Kitchen-Oven-Prop-icon.png",
+    "previewUrl": "",
+    "_wiki": {
+      "href": ""
+    },
+    "order": 999999
+  },
+  {
+    "id": 3439,
+    "guid": "kaHPzlpbmz",
+    "type": "Furniture",
+    "name": "Ice Side Sofa",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/e/e0/Ice-Side-Sofa-Prop-icon.png",
+    "previewUrl": "",
+    "_wiki": {
+      "href": ""
+    },
+    "order": 999999
+  },
+  {
+    "id": 3440,
+    "guid": "XS4hL7_myt",
+    "type": "Furniture",
+    "name": "Ice Single Bed",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/6/64/Ice-Single-Bed-Prop-icon.png",
+    "previewUrl": "",
+    "_wiki": {
+      "href": ""
+    },
+    "order": 999999
+  },
+  {
+    "id": 3441,
+    "guid": "pRxzd7k6lD",
+    "type": "Special",
+    "name": "Cutscene",
+    "icon": "https://sky-planner.com/assets/icons/question.webp"
+  },
+  {
+    "id": 3442,
+    "guid": "wqgnnEloIX",
+    "type": "Quest",
+    "name": "Quest 1",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/8/8b/Exclamation-mark-Ray.png"
+  },
+  {
+    "id": 3443,
+    "guid": "kqq8XXOpyg",
+    "type": "Quest",
+    "name": "Quest 2",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/8/8b/Exclamation-mark-Ray.png"
+  },
+  {
+    "id": 3444,
+    "guid": "eMfyyl4bFe",
+    "type": "Quest",
+    "name": "Quest 3",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/8/8b/Exclamation-mark-Ray.png"
+  },
+  {
+    "id": 3445,
+    "guid": "N6OiRCuu61",
+    "type": "Special",
+    "name": "15 Event Currency",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/0/00/Feast-ticket-Ray.png"
+  },
+  {
+    "id": 3446,
+    "guid": "Km9TJGzOHj",
+    "type": "Special",
+    "name": "Blessing",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/8/8e/5CandlesSpell.png"
   }
 ]
