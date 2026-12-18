@@ -366,7 +366,7 @@
     ]
   },
   // #endregion
-  // #region Days of Feast (2024)
+  // #region Days of Feast (2025)
   {
     "guid": "WXr9EhQ7Wk",
     "name": "Winter Scarf Cape",
@@ -493,6 +493,162 @@
   },
   {
     "guid": "U9z2a6b-pp",
+    "name": "Days of Feast Pack",
+    "price": 6.99,
+    "returning": true,
+    "c": 25,
+    "items": [
+      "z2M4HqpR9C"
+    ]
+  },
+  // #endregion
+  // #region Days of Feast (2026)
+  {
+    "guid": "y5F46xbC3o",
+    "name": "Wondrous Winter Adornment",
+    "price": 14.99,
+    "items": [
+      "ncvEayaZKm", 
+      "_blbgrhY8C"
+    ]
+  },
+  {
+    "guid": "Ueo8sh5WFP",
+    "name": "Wondrous Winter Snowflake",
+    "price": 9.99,
+    "items": [
+      "W8B0TNrxM0"
+    ]
+  },
+  {
+    "guid": "_CzdMINNBB",
+    "name": "Winter Scarf Cape",
+    "price": 14.99,
+    "returning": true,
+    "items": [
+      "kKDtHO9xi6"
+    ]
+  },
+  {
+    "guid": "Zc5IGCR3T0",
+    "name": "Fluffy Winter Wear",
+    "price": 6.99,
+    "returning": true,
+    "items": [
+      "8aWnwc3_C6","aoUa2jtXfL"
+    ]
+  },
+  {
+    "guid": "zaowjUfhco",
+    "name": "Snowkid Accessory",
+    "price": 1.99,
+    "returning": true,
+    "items": [
+      "6T4gsS3ZUX"
+    ]
+  },
+  {
+    "guid": "0hFBxPMBqO",
+    "name": "Wonderland Primose Pinafore Set",
+    "price": 11.99,
+    "returning": true,
+    "items": [
+      "tSAl1nV-qo",
+      "fLbULqwumS"
+    ]
+  },
+  {
+    "guid": "K6-T3cLDON",
+    "name": "Wonderland Cafe Corridor",
+    "price": 19.99,
+    "returning": true,
+    "items": [
+      "OJ38-415Wd"
+    ]
+  },
+  {
+    "guid": "Tf8JSLPh0J",
+    "name": "Winter Quilted Cape",
+    "price": 14.99,
+    "returning": true,
+    "items": [
+      "quSFDuWUoV"
+    ]
+  },
+  {
+    "guid": "l0KZWhSUB2",
+    "name": "Cozy Hermit Boots",
+    "price": 6.99,
+    "returning": true,
+    "items": [
+      "pT4AVkYVZP"
+    ]
+  },
+  {
+    "guid": "71Mo5IuDWg",
+    "name": "Tournament Skyball Set",
+    "price": 14.99,
+    "returning": true,
+    "items": [
+      "sZRjoCGw_u"
+    ]
+  },
+  {
+    "guid": "qrB86sLxbu",
+    "name": "Cozy Hermit Cape",
+    "price": 14.99,
+    "returning": true,
+    "items": [
+      "Nep9ocMylo"
+    ]
+  },
+  {
+    "guid": "u1hz_KUIhy",
+    "name": "Days of Feast Horns",
+    "price": 14.99,
+    "returning": true,
+    "items": [
+      "rQQmknOn9a"
+    ]
+  },
+  {
+    "guid": "LYFgaBTfyx",
+    "name": "Snowflake Cape",
+    "price": 14.99,
+    "returning": true,
+    "items": [
+      "gnC7YQCAug"
+    ]
+  },
+  {
+    "guid": "rCRePmEpHs",
+    "name": "Winter Ancestor Cape",
+    "price": 9.99,
+    "returning": true,
+    "items": [
+      "B3YJxxJKJX"
+    ]
+  },
+  {
+    "guid": "wUyXlsuKR0",
+    "name": "Snowflake Hair Accessory",
+    "price": 1.99,
+    "returning": true,
+    "items": [
+      "VZyiD3Wmtp"
+    ]
+  },
+  {
+    "guid": "vviqisei5C",
+    "name": "Winter Feast Snowglobe",
+    "price": 9.99,
+    "returning": true,
+    "items": [
+      "4i2CdmSgmX"
+    ]
+  },
+  {
+    "guid": "YYaFvIb1XM",
     "name": "Days of Feast Pack",
     "price": 6.99,
     "returning": true,

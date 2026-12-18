@@ -132,6 +132,41 @@
     "type": "Object",
     "name": "Snowglobe IAP Box",
     "iaps": ["SjSboH3d36", "_Nj12DJmj_", "h4lHGzWWcj", "u4XCt0wyO9", "w1m_KJJD2I", "sAB1bRtryG", "RTL1XnTEcC", "kzvjwHcyM_", "bOWfaB6joE"]
+  },
+  // #endregion
+  // #region Days of Feast (2026)
+  {
+    "guid": "ihmNdjrJ0R",
+    "type": "Spirit",
+    "spirit": "KYhwsjTkp-",
+    "name": "Mellow Musician",
+    "itemList": "4dHPmfZltu"
+  },
+  {
+    "guid": "aIucShJcqG",
+    "type": "Spirit",
+    "spirit": "hovmkrquOR",
+    "name": "Talented Builder",
+    "itemList": "P9X3MvBiLc"
+  },
+  {
+    "guid": "cq_9hgC49m",
+    "type": "Store",
+    "iaps": ["y5F46xbC3o", "Ueo8sh5WFP"]
+  },
+  {
+    "guid": "um6iQ4nHXu",
+    "type": "Spirit",
+    "spirit": "j1UqKci8Hb",
+    "name": "Event Staff (Office)",
+    "iaps": ["u1hz_KUIhy", "LYFgaBTfyx", "YYaFvIb1XM"]
+  },
+  {
+    "guid": "SVTnMW6dX8",
+    "type": "Spirit",
+    "spirit": "Ej3SZgZ2WL",
+    "name": "Spinning Mentor",
+    "iaps": ["_CzdMINNBB", "Zc5IGCR3T0", "zaowjUfhco", "K6-T3cLDON", "0hFBxPMBqO", "l0KZWhSUB2", "Tf8JSLPh0J", "71Mo5IuDWg", "qrB86sLxbu", "vviqisei5C", "rCRePmEpHs", "wUyXlsuKR0"]
   }
   // #endregion
 ]

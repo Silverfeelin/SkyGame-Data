@@ -404,6 +404,24 @@
 { "guid": "MtdiYzIaTN", "item": "RFMVpbZOil", "h": 15 },
 { "guid": "uX7h_g8Tyo", "item": "7lrenJRCtn", "c": 2, "nw": "AIyDZ4aAzI", "n": "Ve15OB_XIi" },
 { "guid": "AIyDZ4aAzI", "item": "GoESQXsRjl", "c": 65 },
-{ "guid": "Ve15OB_XIi", "item": "oHChsGl8AZ", "c": 150 }
+{ "guid": "Ve15OB_XIi", "item": "oHChsGl8AZ", "c": 150 },
+  // #endregion
+  // #region Days of Feast (2026)
+  { "guid": "ydL0pPbEvj", "item": "pRxzd7k6lD", "nw": "sA0bQuOYHx", "n": "YmaxhuThyH", "ne": "koL8EjLsvz" },
+  { "guid": "sA0bQuOYHx", "item": "wSiIvqMCrT", "ec": 12 },
+  { "guid": "koL8EjLsvz", "item": "wqgnnEloIX", "n": "3Bieq0_ybN" },
+  { "guid": "YmaxhuThyH", "item": "NLHC0F_Oc3", "c": 5, "nw": "AStdkmxnSS", "n": "9y3JOiXUBY" },
+  { "guid": "AStdkmxnSS", "item": "Tgl1QP3BwY", "ec": 27 },
+  { "guid": "9y3JOiXUBY", "item": "Q4CND7s5EE", "ec": 39 },
+  { "guid": "3Bieq0_ybN", "item": "kqq8XXOpyg", "n": "9j37EE4mpe" },
+  { "guid": "9j37EE4mpe", "item": "eMfyyl4bFe", "n": "As2iN5Octt" },
+  { "guid": "As2iN5Octt", "item": "N6OiRCuu61" },
+  // Office
+{ "guid": "kXgHBSivLV", "item": "FG23AJzDOD", "c": 2, "nw": "2JQdWGhFM4", "n": "wN0xLX5AUx", "ne": "Vocj2RVQHm" },
+{ "guid": "2JQdWGhFM4", "item": "jbcKW_vibd", "c": 3 },
+{ "guid": "Vocj2RVQHm", "item": "RFMVpbZOil", "h": 15 },
+{ "guid": "wN0xLX5AUx", "item": "7lrenJRCtn", "c": 2, "nw": "pVYsx-gL9j", "n": "Zbrrjp-D08" },
+{ "guid": "pVYsx-gL9j", "item": "GoESQXsRjl", "c": 65 },
+{ "guid": "Zbrrjp-D08", "item": "oHChsGl8AZ", "c": 150 }
   // #endregion
 ]
