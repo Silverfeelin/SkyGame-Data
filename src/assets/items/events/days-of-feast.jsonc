@@ -846,12 +846,5 @@
     "type": "Special",
     "name": "15 Event Currency",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/0/00/Feast-ticket-Ray.png"
-  },
-  {
-    "id": 3446,
-    "guid": "Km9TJGzOHj",
-    "type": "Special",
-    "name": "Blessing",
-    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/8/8e/5CandlesSpell.png"
   }
 ]
