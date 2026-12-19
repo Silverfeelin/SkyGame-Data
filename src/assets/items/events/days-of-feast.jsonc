@@ -664,7 +664,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/3/30/Snowkid-Hair-Accessory-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/7/70/Snowkid-Hair-Accessory.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast#Snowkid_Accessory"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2025#Snowkid_Accessory"
     },
     "order": 6400
   },
@@ -690,9 +690,9 @@
     "type": "Cape",
     "name": "Wondrous Winter Adornment Cape",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/a/a3/Wondrous-Winter-Adornment-Shawl-Cape-icon.png",
-    "previewUrl": "",
+    "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/b/b4/Wondrous-Winter-Adornment-Shawl-Cape-back.png",
     "_wiki": {
-      "href": ""
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026#Wondrous_Winter_Adornment"
     },
     "order": 19666
   },
@@ -702,9 +702,9 @@
     "type": "HeadAccessory",
     "name": "Wondrous Winter Adornment Yeti Earmuffs",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/f/f3/Wondrous-Winter-Adornment-Yeti-Earmuffs-Head-Accessory-icon.png",
-    "previewUrl": "",
+    "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/2/21/Wondrous-Winter-Adornment-Yeti-Earmuffs-Head-Accessory-real.png",
     "_wiki": {
-      "href": ""
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026#Wondrous_Winter_Adornment"
     },
     "order": 2800
   },
@@ -714,9 +714,9 @@
     "type": "HairAccessory",
     "name": "Wondrous Winter Snowflake",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/5/52/Wondrous-Winter-Snowflake-Hair-Accessory-icon.png",
-    "previewUrl": "",
+    "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/91/Wondrous-Winter-Snowflake-Hair-Accessory-real.png",
     "_wiki": {
-      "href": ""
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026#Wondrous_Winter_Snowflake"
     },
     "order": 9200
   },
@@ -726,9 +726,9 @@
     "type": "Necklace",
     "name": "Festive Neck Wreath",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/9b/Festive-Neck-Wreath-Necklace-icon.png",
-    "previewUrl": "",
+    "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/7/76/Festive-Neck-Wreath-Necklace-real.png",
     "_wiki": {
-      "href": ""
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026#Festive_Neck_Wreath"
     },
     "order": 6300
   },
@@ -738,13 +738,13 @@
     "type": "OutfitShoes",
     "name": "Festive Attire Trousers",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/b/b0/Festive-Attire-Trousers-Outfit-icon.png",
-    "previewUrl": "",
+    "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/8/86/Festive-Attire-Trousers-Outfit-front.png",
     "dye": {
       "primary": {},
       "previewUrl": "https://sky-planner.com/assets/game/dyes/outfit/Feast_suspenderpants.jpg"
     },
     "_wiki": {
-      "href": ""
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026#Festive_Attire_Trousers"
     },
     "order": 4600
   },
@@ -754,13 +754,13 @@
     "type": "Cape",
     "name": "Festive Attire Cape",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/4/42/Festive-Attire-Cape-icon.png",
-    "previewUrl": "",
+    "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/f/fb/Festive-Attire-Cape-back.png",
     "dye": {
       "primary": {},
       "previewUrl": "https://sky-planner.com/assets/game/dyes/cape/Feast_postmancoat.jpg"
     },
     "_wiki": {
-      "href": ""
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026#Festive_Attire_Cape"
     },
     "order": 19633
   },
@@ -770,9 +770,9 @@
     "type": "Furniture",
     "name": "Ice Console",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/5/5f/Ice-Console-Table-Prop-icon.png",
-    "previewUrl": "",
+    "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/7/7f/Ice-Console-Table-Prop-real.png",
     "_wiki": {
-      "href": ""
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026#Ice_Console_Table_Prop"
     },
     "order": 8940
   },
@@ -782,9 +782,9 @@
     "type": "Furniture",
     "name": "Ice Kitchen Oven",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/7/7f/Ice-Kitchen-Oven-Prop-icon.png",
-    "previewUrl": "",
+    "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/9c/Ice-Kitchen-Oven-Prop-real.png",
     "_wiki": {
-      "href": ""
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026#Ice_Kitchen_Oven_Prop"
     },
     "order": 8960
   },
@@ -794,9 +794,9 @@
     "type": "Furniture",
     "name": "Ice Side Sofa",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/e/e0/Ice-Side-Sofa-Prop-icon.png",
-    "previewUrl": "",
+    "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/b/b7/Ice-Side-Sofa-Prop-real.png",
     "_wiki": {
-      "href": ""
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026#Ice_Side_Sofa_Prop"
     },
     "order": 8980
   },
@@ -806,9 +806,9 @@
     "type": "Furniture",
     "name": "Ice Single Bed",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/6/64/Ice-Single-Bed-Prop-icon.png",
-    "previewUrl": "",
+    "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/b/b5/Ice-Single-Bed-Prop-real.png",
     "_wiki": {
-      "href": ""
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026#Ice_Single_Bed_Prop"
     },
     "order": 8920
   },
