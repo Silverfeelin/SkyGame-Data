@@ -1560,5 +1560,17 @@
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Arles_Oil_Lamp"
     },
     "order": 13500
+  },
+  {
+    "id": 3446,
+    "guid": "57ffOZtCzl",
+    "type": "Furniture",
+    "name": "Stone Small Cube",
+    "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/97/Stone-Small-Cube-Prop-icon.png",
+    "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/6/63/Stone-Small-Cube-Prop.png",
+    "_wiki": {
+      "href": ""
+    },
+    "order": 8550
   }
 ]
