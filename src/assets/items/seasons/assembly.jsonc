@@ -126,7 +126,7 @@
       "primary": {}
     },
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Assembly_Guide#Pillow"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Assembly_Guide#Pillow_Prop"
     },
     "order": 1100
   },
@@ -172,7 +172,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/c/cb/Icon_prop_pot.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/2/2c/Assembly_prop_pot_down.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Assembly_Guide#Jar"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Assembly_Guide#Jar_Prop"
     },
     "order": 1000
   },
@@ -194,7 +194,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/2/21/Icon_prop_assembly_brazier.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/7/7c/Prop_forest_treehouse_brazier.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Assembly_Guide#Brazier"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Assembly_Guide#Brazier_Prop"
     },
     "order": 900
   },
@@ -230,7 +230,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/d/dc/Icon_prop_bookcase.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/2/20/Assembly_prop_bookcase_2.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Assembly_Guide#Bookcase"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Assembly_Guide#Bookcase_Prop"
     },
     "order": 1000
   },
@@ -248,7 +248,7 @@
       "secondary": {}
     },
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Assembly_Guide#Tent"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Assembly_Guide#Tent_Prop"
     },
     "order": 1300
   },

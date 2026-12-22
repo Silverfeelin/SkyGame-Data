@@ -8,7 +8,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/a/ae/Icon_hair_elder_isle.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/7/70/Hair19-Isle_Elder.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Isle_Elder#Hair"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Elder_of_the_Isle#Hair"
     },
     "order": 3100
   },
@@ -21,7 +21,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/a/a0/Elder-Mask-Icon-Isle-Morybel-0146.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/f/ff/Elder-of-the-Isle-Face-Accessory.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Isle_Elder#Face_Accessory"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Elder_of_the_Isle#Face_Accessory"
     },
     "order": 800
   },
@@ -34,7 +34,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/5/58/Icon_hair_elder_prairie.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/2/24/Hair20-Prairie_Elder.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Prairie_Elder#Hair"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Elder_of_the_Prairie#Hair"
     },
     "order": 3200
   },
@@ -47,7 +47,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/f/f6/Elder-Mask-Icon-Prairie-Morybel-0146.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/1/11/Elder-of-the-Prairie-Face-Accessory.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Prairie_Elder#Face_Accessory"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Elder_of_the_Prairie#Face_Accessory"
     },
     "order": 900
   },
@@ -60,7 +60,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/e/e5/Icon_hair_elder_forest.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/c/c6/Hair21-Forest_Elder.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Forest_Elder#Hair"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Elder_of_the_Forest#Hair"
     },
     "order": 3300
   },
@@ -73,7 +73,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/f/f1/Elder-Mask-Icon-Forest-Morybel-0146.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/7/72/Elder-of-the-Forest-Face-Accessory.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Forest_Elder#Face_Accessory"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Elder_of_the_Forest#Face_Accessory"
     },
     "order": 1000
   },
@@ -86,7 +86,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/0/07/Icon_hair_elder_valley_2.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/a/ae/Hair23-Valley_Elder_2.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Valley_Elders#Hair"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Elder_of_the_Valley#Hair"
     },
     "order": 3500
   },
@@ -99,7 +99,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/1/10/Icon_hair_elder_valley_1.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/0/01/Hair22-Valley_Elder_1.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Valley_Elders#Hair"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Elder_of_the_Valley#Hair"
     },
     "order": 3400
   },
@@ -112,7 +112,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/f/f0/Icon_hair_elder_wasteland.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/5/58/Hair24-Wasteland_Elder.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Wasteland_Elder#Hair"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Elder_of_the_Wasteland#Hair"
     },
     "order": 3600
   },
@@ -125,7 +125,7 @@
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/97/Icon_hair_elder_vault.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/c/cf/Hair25-Vault_Elder.png",
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Vault_Elder#Hair"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Elder_of_the_Vault#Hair"
     },
     "order": 3700
   },

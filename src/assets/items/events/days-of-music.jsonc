@@ -20,6 +20,9 @@
     "name": "Etude No. 1",
     "sheet": "HH1",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/e/ed/MusicSheet02-Ray.png",
+    "_wiki": {
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Harmony_Hall#Harmony_Hall_Guide"
+    },
     "order": 102
   },
   {
@@ -29,6 +32,9 @@
     "name": "Etude No. 2",
     "sheet": "HH2",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/f/ff/MusicSheet03-Ray.png",
+    "_wiki": {
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Harmony_Hall#Harmony_Hall_Guide"
+    },
     "order": 103
   },
   {
@@ -38,6 +44,9 @@
     "name": "Etude No. 3",
     "sheet": "HH3",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/d/dc/MusicSheet04-Ray.png",
+    "_wiki": {
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Harmony_Hall#Harmony_Hall_Guide"
+    },
     "order": 104
   },
   {
@@ -47,6 +56,9 @@
     "name": "Etude No. 4",
     "sheet": "HH4",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/1/1c/MusicSheet05-Ray.png",
+    "_wiki": {
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Harmony_Hall#Harmony_Hall_Guide"
+    },
     "order": 105
   },
   {
@@ -97,6 +109,9 @@
     "name": "Music's Embrace",
     "sheet": "HH5",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/f/f0/MusicSheetN-Ray.png",
+    "_wiki": {
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Harmony_Hall#Harmony_Hall_Guide"
+    },
     "order": 101
   },
   {
@@ -157,7 +172,7 @@
     },
     "order": 4100,
     "_wiki": {
-      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Music/2024#Marching_Band_Outfit"
+      "href": "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Music/2024#Music_Marching_Uniform_Outfit"
     }
   },
   {
