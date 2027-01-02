@@ -1436,6 +1436,10 @@
     "name": "Large Circle Rug",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/3/32/Large-Circle-Rug-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/2/24/Large-Circle-Rug-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Large_Circle_Rug"
     },
