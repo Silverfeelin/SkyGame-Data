@@ -36,6 +36,9 @@
     "type": "Furniture",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/4/40/Floor-Curtain-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/b/bf/Floor-Curtain-Prop.png",
+    "dye": {
+      "primary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Workshop_Show_%26_Tell#Floor_Curtain"
     },
@@ -48,6 +51,9 @@
     "type": "Prop",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/e/ee/Small-Flower-Vase-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/3/3b/Small-Flower-Vase-Prop.png",
+    "dye": {
+      "primary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Workshop_Show_%26_Tell#Flower_Vase"
     },
@@ -78,6 +84,10 @@
     "type": "Prop",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/1/1c/Small-C-Shape-Rug-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/a/a2/Small-C-Shape-Rug-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Workshop_Show_%26_Tell#Small_C_Rug"
     },

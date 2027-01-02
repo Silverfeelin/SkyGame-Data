@@ -62,17 +62,34 @@ Use the **season slug** (kebab-case short name, e.g. `carnival`) for the per-sea
 
 ## Step 1: Gather season and spirit data
 
-**Fetch every wiki page with Playwright MCP** — `browser_navigate` to the URL, then
-`browser_snapshot` to read the rendered page. This is the tried-and-tested approach; the
-fandom wiki renders spirit trees and infoboxes client-side, so plain HTTP fetches miss data.
-Do **not** fall back to `WebFetch`, `curl`, or the fandom `api.php` — they are unreliable for
-this wiki and are not permitted here. If Playwright MCP is not available in the session, stop
-and ask the user to enable it rather than substituting another fetch method.
+**Read wiki pages through the MediaWiki API** (`api.php`) with `curl`. It returns the page source, which
+includes the complete spirit trees. Don't fetch `/wiki/...` pages with `curl` or `WebFetch`: those are
+blocked (403).
 
-1. `browser_navigate` to the season wiki link, then `browser_snapshot`. Read: season dates,
+```bash
+curl -sS -G "https://sky-children-of-the-light.fandom.com/api.php" \
+  -d action=parse -d prop=wikitext -d redirects=1 -d format=json -d formatversion=2 \
+  --data-urlencode "page=Carnival Guide"
+```
+
+- The source is in `parse.wikitext`. Errors (e.g. `missingtitle`) come back as HTTP 200 with an `error` object.
+- **Strip `<!-- ... -->` comments first**: pages often contain commented-out placeholder trees with made-up costs.
+- Trees are `{{Friendship Tree}}` templates. In `|nodeC5 = mask 18 SC`, `C` is the column (`L` / `C` / `R`) and `5`
+  the row, where row 1 is the bottom (root) node. The value is the item and its cost: `C` candles, `H` hearts,
+  `SC` seasonal candles, `SH` seasonal hearts, `AC` ascended candles; `SP` / `AP` marks a Season Pass node.
+- A page can hold several trees (season, post-season, traveling spirit). Use the in-season one.
+- Image URLs: `action=query&prop=imageinfo&iiprop=url&titles=File:<name>.png`. Drop the
+  `/revision/latest?cb=...` tail.
+- Item names / icon files behind `{{Icon Name|...}}`: `action=expandtemplates&prop=wikitext&text=...`.
+- For the rendered tables, use `prop=text` (HTML) instead of `prop=wikitext`.
+
+If the API is blocked (403 or a "Just a moment..." page), use Playwright MCP instead (`browser_navigate`, then
+`browser_snapshot`). If that isn't available either, stop and ask the user.
+
+1. Fetch the season page. Read: season dates,
    icon/image URLs, and the list of **season spirits** (including the **season guide**), in
    order, each linking to its own spirit page.
-2. For each spirit page, `browser_navigate` + `browser_snapshot` and read the **spirit tree**: the cosmetics/items it unlocks, the tree
+2. Fetch each spirit page and read the **spirit tree**: the cosmetics/items it unlocks, the tree
    **layout** (which nodes sit in which rows / spurs), and the **cost of each node**
    (candles `c`, hearts `h`, seasonal candles `sc`, seasonal hearts `sh`, ascended candles
    `ac`, etc. — see `ICost` in `src/interfaces/`).
@@ -88,6 +105,10 @@ and ask the user to enable it rather than substituting another fetch method.
    currency types, IAP pack contents, and how IAP items group into shops).
 
 ### Reading the season guide's tree (two-table layout)
+
+In the page source, the season guide's trees are separate `{{Friendship Tree}}` templates (under
+*Friendship Tree* and *Quest Tree*), with rows numbered bottom-up. Combine them as described below; the
+top-down order mentioned there only applies to the rendered tables.
 
 The **season guide** page frequently renders its tree as **two separate wiki tables** that
 must be read as **one combined tree**:

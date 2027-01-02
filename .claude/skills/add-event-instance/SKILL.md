@@ -11,7 +11,7 @@ event instance → event, event instance spirit + spirit tree + nodes, items, IA
 The user provides:
 - The **event name** (e.g. `Days of Color`).
 - The instance **date range** (`date`, `endDate` as `YYYY-MM-DD`).
-- Either the **item/price data directly**, or a **wiki link** to open and read with the Playwright MCP.
+- Either the **item/price data directly**, or a **wiki link** to read through the wiki API (Step 1).
 
 ## Ground rules
 
@@ -44,7 +44,25 @@ If a brand-new event (no existing files), create `<event-slug>.jsonc` in each fo
 
 ## Step 1: Gather instance data
 
-If the user gave the data directly, use it. Otherwise open the provided wiki link with Playwright MCP (`browser_navigate` then `browser_snapshot`) and read:
+If the user gave the data directly, use it. Otherwise read the wiki page through the MediaWiki API (`api.php`) with `curl`. Don't fetch `/wiki/...` pages with `curl` or `WebFetch`: those are blocked (403).
+
+```bash
+curl -sS -G "https://sky-children-of-the-light.fandom.com/api.php" \
+  -d action=parse -d prop=wikitext -d redirects=1 -d format=json -d formatversion=2 \
+  --data-urlencode "page=Days of Nature/2024"
+```
+
+- The source is in `parse.wikitext`. Errors (e.g. `missingtitle`) come back as HTTP 200 with an `error` object.
+- An instance can have its own `<Event>/<year>` page, like the example. Read it as well as the main event page, which can hold the details of returning items.
+- **Strip `<!-- ... -->` comments first**: pages can contain commented-out placeholder trees with made-up costs.
+- Trees are `{{Friendship Tree}}` templates. In `|nodeL1 = {{Icon Name|Ocean Mask|icon}} 16 T`, `L` is the column (`L` / `C` / `R`) and `1` the row, where row 1 is the bottom (root) row. The value is the item and its cost: `C` candles, `H` hearts, `AC` ascended candles, `T` event tickets (`ec`).
+- `{{Icon Name|<item>|icon}}` / `|name}}` is the item's icon file / display name. Resolve it with `action=expandtemplates&prop=wikitext&text=...`: an item can be renamed later, so the name can differ from the key.
+- Image URLs: `action=query&prop=imageinfo&iiprop=url&titles=File:<name>.png`. Drop the `/revision/latest?cb=...` tail.
+- For the rendered page, use `prop=text` (HTML) instead of `prop=wikitext`.
+
+If the API is blocked (403 or a "Just a moment..." page), use Playwright MCP instead (`browser_navigate`, then `browser_snapshot`). If that isn't available either, stop and ask the user.
+
+Read:
 - New cosmetics/items for this instance (name, type, icon URL, preview URL, dye info, wiki anchor).
 - The spirit tree layout and the **cost of each node** (candles `c`, hearts `h`, event currency `ec`, etc.).
 - IAP packs and prices (new packs vs. returning packs).

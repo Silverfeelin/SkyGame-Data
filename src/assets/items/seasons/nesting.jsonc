@@ -460,6 +460,10 @@
     "name": "Nesting Loft Bed",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/0/01/Nesting-Loft-Single-Bed-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/2/2c/Nesting-Loft-Single-Bed-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Loft#Bed"
     },
@@ -648,6 +652,9 @@
     "name": "Monotone Pillow",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/f/f2/Decor-Pillow-One-Color-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/96/Decor-Pillow-One-Color-Prop.png",
+    "dye": {
+      "primary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Decor_Pillow_One_Color"
     },
@@ -660,6 +667,10 @@
     "name": "Stone Bench",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/5/57/Stone-Bench-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/b/b2/Stone-Bench-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Stone_Bench"
     },
@@ -702,6 +713,10 @@
     "name": "Small Solid Rug",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/e/e4/Small-Solid-Rug-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/1/19/Small-Solid-Rug-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Small_Solid_Rug"
     },
@@ -762,6 +777,10 @@
     "name": "Small Striped Rug",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/99/Small-Stripes-Rug-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/0/01/Small-Stripes-Rug-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Small_Stripes_Rug"
     },
@@ -840,6 +859,10 @@
     "name": "Stone Corner Sofa",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/7/7e/Stone-Sofa-Corner-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/7/7b/Stone-Sofa-Corner-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Stone_Sofa_Corner"
     },
@@ -882,6 +905,10 @@
     "name": "Small Half Circle Rug",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/b/b5/Small-Half-Circle-Rug-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/4/48/Small-Half-Circle-Rug-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Small_Semicircle_Rug"
     },
@@ -894,6 +921,10 @@
     "name": "Stone Sofa Side",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/5/5d/Stone-Sofa-Side-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/4/46/Stone-Sofa-Side-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Stone_Sofa_Side"
     },
@@ -942,6 +973,10 @@
     "name": "Medium Solid Rug",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/2/2e/Medium-Solid-Rug-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/7/7b/Medium-Solid-Rug-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Medium_Solid_Rug"
     },
@@ -996,6 +1031,10 @@
     "name": "Medium Striped Rug",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/9e/Medium-Stripes-Rug-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/3/3b/Medium-Stripes-Rug-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Medium_Stripes_Rug"
     },
@@ -1032,6 +1071,9 @@
     "name": "Stone Washstand",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/e/ee/Stone-Washstand-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/f/fc/Stone-Washstand-Prop.png",
+    "dye": {
+      "primary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Stone_Washstand"
     },
@@ -1322,6 +1364,10 @@
     "name": "Stone Wall Mug Rack",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/2/20/Stone-Wall-Mug-Rack-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/1/10/Stone-Wall-Mug-Rack-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Stone_Wall_Mug_Rack"
     },
@@ -1334,6 +1380,10 @@
     "name": "Stone Wall Towel Rack",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/2/21/Stone-Wall-Towel-Rack-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/1/1c/Stone-Wall-Towel-Rack-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Stone_Wall_Towel_Rack"
     },
@@ -1346,6 +1396,10 @@
     "name": "Medium Circle Rug",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/c/ce/Medium-Circle-Rug-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/a/a0/Medium-Circle-Rug-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Medium_Circle_Rug"
     },
@@ -1358,6 +1412,9 @@
     "name": "Stone Kitchen Cabinet",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/b/bd/Stone-Kitchen-Cabinet-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/98/Stone-Kitchen-Cabinet-Prop.png",
+    "dye": {
+      "primary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Stone_Kitchen_Cabinet"
     },
@@ -1382,6 +1439,10 @@
     "name": "Large Solid Rug",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/a/ab/Large-Solid-Rug-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/b/b7/Large-Solid-Rug-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Large_Solid_Rug"
     },
@@ -1436,6 +1497,10 @@
     "name": "Large Circle Rug",
     "icon": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/3/32/Large-Circle-Rug-Prop-icon.png",
     "previewUrl": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/2/24/Large-Circle-Rug-Prop.png",
+    "dye": {
+      "primary": {},
+      "secondary": {}
+    },
     "_wiki": {
       "href": "https://sky-children-of-the-light.fandom.com/wiki/Nesting_Workshop#Large_Circle_Rug"
     },
